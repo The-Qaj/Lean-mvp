@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Lean",
+    "slug": "lean-social",
+    "version": "0.1.0",
+    "orientation": "default",
+    "icon": "./icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.lean.social",
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "dev.lean.social",
+      "softwareKeyboardLayoutMode": "resize",
+      "blockedPermissions": ["android.permission.RECORD_AUDIO", "android.permission.CAMERA"]
+    },
+    "plugins": [
+      "expo-secure-store",
+      ["expo-image-picker", {
+        "photosPermission": "Выберите фото профиля или публикации в Lean.",
+        "cameraPermission": false,
+        "microphonePermission": false
+      }]
+    ],
+    "web": { "bundler": "metro" }
+  }
+}

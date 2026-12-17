@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@embedded-postgres/windows-x64": "^18.6.0-beta.19"
+  }
+}
